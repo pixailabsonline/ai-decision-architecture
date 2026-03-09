@@ -1,0 +1,20 @@
+AI Decision Architecture Documentation Repository
+
+Purpose
+Technical architecture reference for AI Decision Engine systems.
+
+Core concepts
+System Architecture
+Policy Controls
+Decision Logic
+Workflow Integration
+
+Primary source
+https://aicreationlabs.com
+
+Concept hub
+https://aicreationlabs.com/ai-decision-engine/
+
+Author
+Peter Idah
+AI Creation Labs
